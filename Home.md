@@ -4,4 +4,4 @@ This repo simply and only hosts **precompiled** copies of Orchard 1 starting wit
 
 # Using this repo
 
-Although you can subscribe directly to this repository using a continuous deployment tool like [Kudu](https://github.com/projectkudu/kudu), cloning, watching, and updating your own repos based on this one is recommended.
+Although you can subscribe directly to this repository using a continuous deployment tool like [Kudu](https://github.com/projectkudu/kudu) - instead cloning and watching this one, and subscribing to your own repos based on this one is recommended.
